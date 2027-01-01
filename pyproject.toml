@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=70.1", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "genzcloud-sdk-python"
+version = "0.1.0"
+description = "Read-only GENZCLOUD Developer Beta API client for Python"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "GENZCLOUD" }]
+dependencies = []
+keywords = ["genzcloud", "hosting", "deployments", "sdk"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+]
+
+[project.urls]
+Homepage = "https://genzcloud.site/"
+Documentation = "https://docs.genzcloud.site/"
+Repository = "https://github.com/genzcloud-dev/genzcloud-sdk-python"
+Issues = "https://github.com/genzcloud-dev/genzcloud-sdk-python/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+genzcloud = ["py.typed"]
